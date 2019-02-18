@@ -24,6 +24,7 @@ https://embeddedartistry.com/blog/2017/4/6/circular-buffers-in-cc
 Good approach
 700. Search in a Binary Search Tree
 Instead of recursive approach, we can use the BST property and and use iterative approach
+
 struct TreeNode *searchBST(struct TreeNode *root, int val)
  {
     struct TreeNode *p = root;
