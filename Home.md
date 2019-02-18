@@ -26,7 +26,9 @@ Good approach
 Instead of recursive approach, we can use the BST property and and use iterative approach
 
 struct TreeNode *searchBST(struct TreeNode *root, int val)
+
  {
+
     struct TreeNode *p = root;
 
     while (p != NULL && p->val != val)
