@@ -45,3 +45,8 @@ struct TreeNode *searchBST(struct TreeNode *root, int val)
     }
     return p;
 }
+
+
+I2C Vs SPI
+
+https://stackoverflow.com/questions/21848629/what-makes-spi-faster-than-i2c-protocol
