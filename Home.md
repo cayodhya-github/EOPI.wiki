@@ -50,3 +50,7 @@ struct TreeNode *searchBST(struct TreeNode *root, int val)
 I2C Vs SPI
 
 https://stackoverflow.com/questions/21848629/what-makes-spi-faster-than-i2c-protocol
+
+
+https://barrgroup.com/Embedded-Systems/Training-Courses/Reliable-Multithreaded-Programming
+https://barrgroup.com/Embedded-Systems/How-To/RTOS-Preemption-Multitasking
